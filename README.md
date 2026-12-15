@@ -4,7 +4,7 @@
 
 Image captioning for embedded AI &nbsp; · &nbsp; 29.0M parameters &nbsp; · &nbsp; 29.69 MB INT8 checkpoint
 
-[**Full bundle**](https://github.com/chenzj66/uVLM/releases/download/v1.0.0/uVLM-b-INT8-v1.0.0.zip) &nbsp; / &nbsp; [🤗 Hugging Face](https://huggingface.co/AnyEdge/uVLM-b-INT8) &nbsp; / &nbsp; [Weights](https://github.com/chenzj66/uVLM/releases/download/v1.0.0/uvlm-b-int8.safetensors) &nbsp; / &nbsp; [Runtime](https://github.com/chenzj66/uVLM/releases/download/v1.0.0/_uvlm.so) &nbsp; / &nbsp; [Paper](https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_mVLM_A_Vision_Language_Model_for_mNPUs_CVPR_2026_paper.pdf) &nbsp; / &nbsp; [Reproduce](#reproduce) &nbsp; / &nbsp; [License](#license)
+[**Full bundle**](https://github.com/chenzj66/uVLM/releases/download/v1.0.0/uVLM-b-INT8-v1.0.0.zip) &nbsp; / &nbsp; [🤗 Hugging Face](https://huggingface.co/AnyEdge/uVLM-b-INT8) &nbsp; / &nbsp; [Weights](https://github.com/chenzj66/uVLM/releases/download/v1.0.0/uvlm-b-int8.safetensors) &nbsp; / &nbsp; [Runtime](https://github.com/chenzj66/uVLM/releases/download/v1.0.0/_uvlm.so) &nbsp; / &nbsp; [Reproduce](#reproduce) &nbsp; / &nbsp; [License](#license)
 
 </div>
 

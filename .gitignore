@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.safetensors
+*.so
+*.pt
+*.pth
+*.zip
+val2014/
+/predictions*.json
+/my-scores*.json
+/scores.json

@@ -1,0 +1,51 @@
+μVLM Research License • Version 1.0
+
+Copyright © 2026 the μVLM rights holders. All rights reserved except as granted below.
+
+1. Scope
+
+This license covers the μVLM-b INT8 weights, compiled inference runtime,
+vocabulary, evaluation scripts and original documentation distributed by
+the μVLM project. It excludes third-party materials. Photographs, COCO
+annotations, baseline examples and dependencies retain their respective
+licenses and rights. See CREDITS.md.
+
+2. Academic research
+
+To advance embedded AI, the rights holders grant you a worldwide,
+non-exclusive, royalty-free, non-transferable license to download, copy,
+run and adapt the covered materials solely for noncommercial academic
+research, teaching and reproducibility studies. You may publish findings,
+benchmark results and illustrative captions. Please credit the μVLM paper
+and identify the version and evaluation settings you used.
+
+Keep this notice with all copies. Please direct other users to the official
+release. Redistribution of the covered materials, including modified
+weights, requires separate written permission. This does not limit rights
+granted by GitHub's Terms of Service, including viewing and forking a public
+repository on GitHub, or rights that cannot be limited under applicable law.
+
+3. Commercial licensing
+
+All commercial use requires a separate written agreement with the rights
+holders before use. This includes use in product development, commercial
+services, hosted inference, internal business operations and commercial
+distribution, whether or not a fee is charged for the model itself.
+
+A company whose worldwide gross revenue exceeded US$100,000 in its most
+recently completed fiscal year must obtain a paid commercial license for
+commercial use. A company at or below that threshold, or without a completed
+fiscal year, still needs prior written permission for commercial use.
+License fees and royalties are negotiated separately. No commercial rights
+arise from downloading the materials or meeting a revenue threshold.
+
+For licensing and collaboration inquiries, contact chenzj1@sjtu.edu.cn.
+
+4. Other terms
+
+All ungranted rights are reserved. This license ends if you breach its
+terms. Upon termination, stop using the covered materials and delete copies
+under your control, subject to applicable law. The materials are provided
+“as is”, without warranties of any kind. To the fullest extent permitted by
+law, the rights holders accept no liability for damages arising from use
+of the materials.

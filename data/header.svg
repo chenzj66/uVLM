@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 186" width="1040" height="186" role="img" aria-labelledby="title desc">
+  <title id="title">μVLM · CVPR 2026</title>
+  <desc id="desc">A Vision Language Model for μNPUs. An image and its caption sit inside the outline of a microchip.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".2">
+      <stop stop-color="#091928"/><stop offset=".62" stop-color="#102b3c"/><stop offset="1" stop-color="#094048"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle fill="#8ff5e8" fill-opacity=".24" cx="2" cy="2" r="1"/>
+    </pattern>
+    <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="white"/></linearGradient>
+    <mask id="edge"><rect x="410" width="630" height="186" fill="url(#fade)"/></mask>
+    <path id="pin" d="M-28 -51v-10 M-14 -51v-10 M0 -51v-10 M14 -51v-10 M28 -51v-10"/>
+  </defs>
+  <rect width="1040" height="186" rx="16" fill="url(#bg)"/>
+  <rect x="400" width="640" height="186" rx="16" fill="url(#dots)" mask="url(#edge)"/>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, DejaVu Sans, sans-serif">
+    <text x="47" y="99" font-size="84" font-weight="700" letter-spacing="-3" fill="#f2f9ff"><tspan fill="#72e8d2">μ</tspan>VLM</text>
+    <text x="51" y="146" font-size="27" font-weight="400" fill="#cce1eb">A Vision Language Model for μNPUs</text>
+    <text x="350" y="71" font-size="17" font-weight="600" letter-spacing="2" fill="#85e8db">CVPR 2026</text>
+  </g>
+  <g stroke="#5edac8" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <g opacity=".55"><path d="M615 93h175m-120-40h37l26 26h57m-95 55h43l27-27h25m-53-65h13l23 23h17m122 0h28l20-20h45m-93 34h83m-83 14h55l26 26h60m-141-12h32l37 37h27"/>
+    <g fill="#72e8d2"><circle cx="615" cy="93" r="3"/><circle cx="670" cy="53" r="3"/><circle cx="695" cy="134" r="3"/><circle cx="737" cy="42" r="3"/><circle cx="1005" cy="45" r="3"/><circle cx="995" cy="79" r="3"/><circle cx="1008" cy="144" r="3"/></g></g>
+    <g transform="translate(851 93)" stroke-width="3">
+      <use href="#pin"/><use href="#pin" transform="rotate(90)"/><use href="#pin" transform="rotate(180)"/><use href="#pin" transform="rotate(270)"/>
+      <rect x="-50" y="-50" width="100" height="100" rx="16" fill="#10293a"/>
+      <rect x="-32" y="-32" width="64" height="45" rx="5" stroke="#e6fbff" stroke-width="2.5"/>
+      <circle cx="14" cy="-19" r="4" fill="#81f6d7" stroke="none"/>
+      <path d="M-30 6l19-20 14 14 9-9 18 18" stroke-width="3"/>
+      <path d="M-31 24h62m-62 10h39" stroke="#e6fbff"/>
+    </g>
+  </g>
+</svg>

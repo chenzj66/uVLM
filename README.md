@@ -1,5 +1,7 @@
 <div align="center">
 
+# μVLM
+
 <img src="data/header.svg" alt="μVLM · A Vision Language Model for μNPUs · CVPR 2026" width="100%">
 
 Image captioning for embedded AI &nbsp; · &nbsp; 29.0M parameters &nbsp; · &nbsp; 29.69 MB INT8 checkpoint
